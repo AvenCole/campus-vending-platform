@@ -8,7 +8,7 @@ import { SESSION_COOKIE } from "./constants.js";
 
 /**
  * 本机 Node.js 使用 scrypt + 随机盐；Cloudflare Workers 免费版 CPU 限额较低，
- * 在 Worker 里改用加盐 SHA-256（与样例工程一致的取舍）。
+ * 在 Worker 里改用加盐 SHA-256 以适配免费版 CPU 限额。
  */
 export function hashPassword(password) {
   if (globalThis.__SUYE_FAST_HASH__) {

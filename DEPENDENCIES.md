@@ -57,7 +57,7 @@ npm run build
 |---|---|
 | 端口 3011 被占用 | 设置 `PORT` 环境变量，例如 PowerShell：`$env:PORT=3012; npm start` |
 | 前端页面旧内容 | 重新执行 `npm run build` 后再 `npm start` |
-| 想重置演示数据 | `npm run seed` 会重写 `data/store.json`（使用初始试点数据） |
+| 想重置试点数据 | `npm run seed` 会重写 `data/store.json`（使用初始试点数据） |
 | 登录后刷新变成未登录 | 本机 http 下检查是否清除了 Cookie；生产 HTTPS 需设置 `COOKIE_SECURE=true` 或经 Workers 部署 |
 | 线上重新部署 | `npx wrangler login` 后执行 `npx wrangler deploy`（配置见 `wrangler.jsonc`） |
 

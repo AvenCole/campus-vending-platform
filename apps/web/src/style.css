@@ -301,13 +301,6 @@ select.field {
   color: var(--muted);
 }
 
-.eyebrow {
-  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
 
 .display {
   font-weight: 900;
@@ -343,25 +336,7 @@ select.field {
   margin-bottom: 1rem;
 }
 
-.section-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-}
 
-.section-index {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 2.1rem;
-  padding: 0.12rem 0.45rem;
-  border: 2px solid var(--ink);
-  border-radius: 0.5rem;
-  background: var(--lime);
-  font-family: ui-monospace, Consolas, monospace;
-  font-size: 0.78rem;
-  font-weight: 800;
-}
 
 .dashed-line {
   border-top: 2px dashed rgba(26, 19, 51, 0.22);
