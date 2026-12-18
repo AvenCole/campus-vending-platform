@@ -35,7 +35,7 @@
 
 ### 本机运行
 
-环境要求：Node.js ≥ 22.5（使用内置 `node:sqlite` 之外的纯 Node 能力，无原生依赖）、npm。
+环境要求：Node.js ≥ 22.5（纯 JS 依赖，无原生编译模块）、npm。
 
 ```bash
 npm install

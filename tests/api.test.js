@@ -369,7 +369,7 @@ test("缺货/卡货反馈：学生提交、运营处理", async () => {
   }
 });
 
-test("注册新学生：演示余额到账；余额不足被拦截", async () => {
+test("注册新学生：账户余额到账；余额不足被拦截", async () => {
   const { base, close } = await startServer();
   try {
     const registered = await call(base, "POST", "/api/auth/register", {
